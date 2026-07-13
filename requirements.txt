@@ -1,21 +1,20 @@
-# Employee Scraper — Python Dependencies
-# Install with: pip install -r requirements.txt
+# ============================================================
+# Employee Scraper — Production Dependencies
+# ============================================================
 
-# HTTP client used to call the Sling Academy API
-requests==2.32.3
+# HTTP downloads
+requests>=2.31.0
 
-# Data manipulation and CSV output
+# Data processing
 pandas>=2.0.0
 
-# Numeric operations (required by pandas)
-numpy>=1.24.0
+# Excel file support
+openpyxl>=3.1.0      # .xlsx (Excel 2007+)
+xlrd>=2.0.1          # .xls  (Excel 97-2003)
 
-# ---------------------------------------------------------------------------
-# Testing & Development
-# ---------------------------------------------------------------------------
+# ============================================================
+# Development / Testing Dependencies
+# ============================================================
 
-# Enhanced test runner (fully compatible with unittest test cases)
-pytest>=8.0.0
-
-# Typing support back-port for Python < 3.10 (no-op on 3.10+)
-typing_extensions==4.12.2
+pytest>=7.4.0
+pytest-cov>=4.1.0
